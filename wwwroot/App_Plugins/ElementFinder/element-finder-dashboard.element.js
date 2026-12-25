@@ -560,7 +560,7 @@ class x extends O($) {
         ([r, n]) => g`
                                     <uui-tag look="outline">
                                       <span class="usage-count-tag-content">
-                                        <span class="usage-count-culture">${r}</span>
+                                        <span class="usage-count-culture" title=${r}>${r}</span>
                                         <span class="usage-count-value">${n}</span>
                                       </span>
                                     </uui-tag>
@@ -760,7 +760,9 @@ _(x, "properties", {
       --uui-tag-border-radius: 999px;
       --uui-tag-padding: var(--uui-size-space-1) var(--uui-size-space-2);
       box-sizing: border-box;
-      width: 5rem;
+      width: max-content;
+      min-width: 5rem;
+      max-width: 100%;
     }
 
     .usage-count-tag-content {
@@ -768,14 +770,18 @@ _(x, "properties", {
       align-items: center;
       justify-content: space-between;
       gap: var(--uui-size-space-2);
+      min-width: 0;
       width: 100%;
       white-space: nowrap;
       line-height: 1;
     }
 
     .usage-count-culture {
+      min-width: 0;
+      overflow: hidden;
       color: var(--uui-color-text-alt);
       font-weight: 700;
+      text-overflow: ellipsis;
     }
 
     .usage-count-value {
