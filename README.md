@@ -121,19 +121,19 @@ The dashboard displays summary cards by risk level, search and filtering tools, 
 2.  Filter candidates by **Type** (Document Type, Property, Data Type) or **Risk** level (Low, Moderate, Review, High).
 3.  Refresh results on demand using **Scan again**.
 
-![Content Cleaner Dashboard]([#Dashboard])
+![Content Cleaner Dashboard, showing the dashboard overview](https://raw.githubusercontent.com/Nikhilgirirajdigital/umb.elementfinder/main/screenshots/content-cleaner-dashboard.png)
 
 #### Inspecting Usages
 
 Selecting **View usage** on any candidate opens the slide-out workspace to inspect every place where an item is referenced (content pages, block editor configurations, compositions, and data types) with direct links to edit them:
 
-![Content Cleaner Usages]([#Usages])
+![Content Cleaner Usages, showing content cleaner usage details](https://raw.githubusercontent.com/Nikhilgirirajdigital/umb.elementfinder/main/screenshots/content-cleaner-usages.png)
 
 #### Safe Deletion & Automatic Block Pruning
 
 Delete individual candidates or select multiple items for batch deletion. A confirmation popup appears detailing what is being deleted:
 
-![Delete Warning Popup]([#Delete Warning Popup])
+![Delete Warning Popup, showing the confirmation message before deletion](https://raw.githubusercontent.com/Nikhilgirirajdigital/umb.elementfinder/main/screenshots/content-cleaner-delete-warning.png)
 
 When deleting a Document Type (including Element Types), Content Cleaner automatically removes block references and area configurations from Block List and Block Grid Data Types, preventing `undefined` block errors in the backoffice.
 
